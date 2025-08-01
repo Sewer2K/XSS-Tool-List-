@@ -1,6 +1,6 @@
 # XSS Exploitation Tools Repository 🚀
 
-![Project Logo](https://via.placeholder.com/150?text=Logo)\
+![Project Logo](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQdzlsLqv-egp70i1ZkZmvBrN_C3ULoUCmQ8KTeeMpeBkUBd8BXNLfCeO0&s=10)/
 **A Curated Collection of Cross-Site Scripting (XSS) Tools for Ethical Security Testing**
 
 Welcome to the **XSS Exploitation Tools Repository**, a professionally curated collection of **30 powerful tools** designed for ethical hacking, penetration testing, and security research. This repository includes the Browser Exploitation Framework (BeEF), RouterSploit, and other cutting-edge tools for detecting and exploiting Cross-Site Scripting (XSS) vulnerabilities. Each tool is detailed with comprehensive descriptions, pros, cons, use cases, and usage instructions, categorized as **Free** or **Paid**, with clickable links to GitHub repositories, official websites, or alternative sources for tools without public repositories.
